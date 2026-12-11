@@ -1,0 +1,50 @@
+/* Deliberately plain CSS: no framework, easy to explain and change. */
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0 auto; max-width: 960px; padding: 1.5rem 1rem 3rem;
+  background: #f6f7f9; color: #1c2333;
+}
+header h1 { margin-bottom: 0.2rem; }
+.subtitle { color: #5a6478; margin-top: 0; }
+.card {
+  background: #fff; border: 1px solid #dde2ea; border-radius: 10px;
+  padding: 1rem 1.25rem; margin-bottom: 1rem;
+}
+.card h2 { margin-top: 0; font-size: 1.05rem; }
+form label { display: block; margin-bottom: 0.6rem; font-size: 0.9rem; }
+input, select {
+  width: 100%; padding: 0.5rem; margin-top: 0.2rem;
+  border: 1px solid #c4ccd9; border-radius: 6px; font: inherit;
+}
+button {
+  background: #2456c8; color: #fff; border: 0; border-radius: 6px;
+  padding: 0.55rem 1rem; font: inherit; cursor: pointer;
+}
+button:hover { background: #1d47a8; }
+button.small { padding: 0.25rem 0.6rem; font-size: 0.85rem; }
+button.danger { background: #b3261e; }
+#agent-form { display: flex; gap: 0.5rem; }
+#agent-form input { flex: 1; margin-top: 0; }
+.hint { color: #5a6478; font-size: 0.85rem; }
+.message { min-height: 1.2em; font-weight: 600; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 700px) { .columns { grid-template-columns: 1fr; } }
+.pipeline {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+.stage { background: #f0f3f8; border-radius: 8px; padding: 0.6rem; }
+.stage h3 { margin: 0 0 0.5rem; font-size: 0.9rem; }
+.job {
+  background: #fff; border: 1px solid #dde2ea; border-radius: 6px;
+  padding: 0.5rem; margin-bottom: 0.5rem; font-size: 0.9rem;
+}
+.job .role { color: #5a6478; display: block; }
+.job select { margin: 0.4rem 0; padding: 0.3rem; }
+ul.plain { list-style: none; padding: 0; margin: 0; }
+ul.plain li {
+  padding: 0.45rem 0; border-bottom: 1px solid #edf0f5;
+  display: flex; justify-content: space-between; gap: 1rem;
+}
+.empty { color: #5a6478; }

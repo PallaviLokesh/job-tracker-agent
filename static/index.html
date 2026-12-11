@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Tracker</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Job Tracker</h1>
+    <p class="subtitle">Track applications, recruiter calls and follow-ups.</p>
+  </header>
+
+  <!-- The agent box: type plain English, the Python agent works out the rest. -->
+  <section class="card">
+    <h2>Ask the agent</h2>
+    <form id="agent-form">
+      <input id="agent-input" type="text" autocomplete="off"
+             placeholder='e.g. applied to Acme Corp for Test Automation Engineer'>
+      <button type="submit">Send</button>
+    </form>
+    <p class="hint">
+      Try: “recruiter Sarah from Acme Corp called about an interview” ·
+      “follow up with Acme Corp tomorrow” · “move Acme Corp to interview”
+    </p>
+    <p id="agent-message" class="message" aria-live="polite"></p>
+  </section>
+
+  <section class="card">
+    <h2>Today's focus</h2>
+    <ul id="due-list" class="plain"></ul>
+  </section>
+
+  <section class="card">
+    <h2>Pipeline</h2>
+    <div id="pipeline" class="pipeline"></div>
+  </section>
+
+  <div class="columns">
+    <section class="card">
+      <h2>Add application</h2>
+      <form id="application-form">
+        <label>Company <input name="company" required></label>
+        <label>Role <input name="role"></label>
+        <label>Status
+          <select name="status" id="status-select"></select>
+        </label>
+        <button type="submit">Add application</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Log a call</h2>
+      <form id="call-form">
+        <label>Company <input name="company" required></label>
+        <label>Who called <input name="caller"></label>
+        <label>What was said <input name="notes"></label>
+        <button type="submit">Log call</button>
+      </form>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Call log</h2>
+    <ul id="call-list" class="plain"></ul>
+  </section>
+
+  <section class="card">
+    <h2>Follow-ups</h2>
+    <ul id="follow-up-list" class="plain"></ul>
+  </section>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

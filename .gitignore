@@ -1,0 +1,11 @@
+# Local database — contains your real job-search data, never commit it
+*.db
+job_tracker.db
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Editor / OS noise
+.DS_Store
+.venv/
